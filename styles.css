@@ -390,7 +390,7 @@
 }
 
 .time-tracker {
-  background-image: url(background.png);
+  background-image: url("images/background.png");
   color: white;
 }
 
@@ -421,7 +421,7 @@
 }
 
 .bottom-card {
-  background-image: url(background.png);
+  background-image: url("images/background.png");
   border-radius: 20px;
   padding: 10px;
   color: white;
