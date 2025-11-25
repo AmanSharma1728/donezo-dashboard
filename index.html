@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donezo</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <div class="logo">
+          <img class="person-image round" src="icon-1.jpg" alt="logo" />
+          <p class="big-font">Donezo</p>
+        </div>
+
+        <div class="menu">
+          <div class="small-font">MENU</div>
+          <div class="links">
+            <div class="icon-link">
+              <i
+                style="color: green"
+                class="bi bi-grid-1x2-fill sidebar-icon"
+              ></i>
+              <p class="active">Dashboard</p>
+            </div>
+            <div class="icon-link">
+              <i class="bi bi-card-checklist sidebar-icon"></i>
+              <p>Tasks</p>
+            </div>
+            <div class="icon-link">
+              <i class="bi bi-calendar sidebar-icon"></i>
+              <p>Calendar</p>
+            </div>
+          </div>
+
+          <div class="small-font">GENERAL</div>
+          <div class="links">
+            <div class="icon-link">
+              <i class="bi bi-gear sidebar-icon"></i>
+              <p>Settings</p>
+            </div>
+            <div class="icon-link">
+              <i class="bi bi-person-raised-hand sidebar-icon"></i>
+              <p>Help</p>
+            </div>
+            <div class="icon-link">
+              <i class="bi bi-box-arrow-right sidebar-icon"></i>
+              <p>Logout</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-card">
+          <div class="image-heading-para">
+            <img
+              src="app-icon.png"
+              alt="app-icon"
+              class="person-image round-small"
+            />
+            <h2>Download our Mobile App</h2>
+            <p class="small-font">Get easy in another way</p>
+          </div>
+          <button class="btn add-project download-btn">Download</button>
+        </div>
+      </aside>
+      <main class="main-content">
+        <header class="top-header">
+          <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" class="search-input" placeholder="Search task" />
+          </div>
+          <div class="profile">
+            <button class="mailbox white round big-font noborder">✉</button>
+            <button class="alert white round big-font noborder">🔔</button>
+            <img class="person-image round" src="man-1.jpg" alt="man-1" />
+            <div class="name-email">
+              <p class="name">Aman Sharma</p>
+              <p class="small-font grey">hello.world@example.com</p>
+            </div>
+          </div>
+        </header>
+        <section class="dashboard-grid">
+          <div class="middle-header">
+            <div class="heading">
+              <h2 class="actual-heading">Dashboard</h2>
+              <p class="actual-para">
+                Plan,prioritise and accomplish your task with ease
+              </p>
+            </div>
+            <div class="button-container">
+              <button class="btn add-project">
+                + &nbsp; &nbsp;Add Project
+              </button>
+              <button class="btn import-data">Import Data</button>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="card card1">
+              <div class="card-header">
+                <p>Total Projects</p>
+                <button class="btn arrow-button">↗</button>
+              </div>
+              <h1>24</h1>
+              <div class="card-footer1">
+                <button class="footer-button">5 ⬆</button>
+                <p>Increased from last month</p>
+              </div>
+            </div>
+            <div class="card card2">
+              <div class="card-header">
+                <p>Ended Projects</p>
+                <button class="btn arrow-button2">↗</button>
+              </div>
+              <h1>10</h1>
+              <div class="card-footer">
+                <button class="footer-button2">5 ⬆</button>
+                <p>Increased from last month</p>
+              </div>
+            </div>
+            <div class="card card2">
+              <div class="card-header">
+                <p>Running Projects</p>
+                <button class="btn arrow-button2">↗</button>
+              </div>
+              <h1>12</h1>
+              <div class="card-footer">
+                <button class="footer-button2">5 ⬆</button>
+                <p>Increased from last month</p>
+              </div>
+            </div>
+            <div class="card card2">
+              <div class="card-header">
+                <p>Pending Projects</p>
+                <button class="btn arrow-button2">↗</button>
+              </div>
+              <h1>2</h1>
+              <div class="card-footer">
+                <button class="footer-button2">5 ⬆</button>
+                <p>Increased from last month</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-container">
+            <div class="progress-grid">
+              <div class="card project-analytics">
+                <p class="progress-heading">Project Analytics</p>
+                <div class="analytics-container">
+                  <div class="analytic-per-day">
+                    <div class="analytic"></div>
+                    <div class="day">S</div>
+                  </div>
+                  <div class="analytic-per-day">
+                    <div class="analytic"></div>
+                    <div class="day">M</div>
+                  </div>
+                  <div class="analytic-per-day">
+                    <div
+                      class="analytic"
+                      style="background-color: darkgreen"
+                    ></div>
+                    <div class="day">T</div>
+                  </div>
+                  <div class="analytic-per-day">
+                    <div class="analytic"></div>
+                    <div class="day">W</div>
+                  </div>
+                  <div class="analytic-per-day">
+                    <div class="analytic"></div>
+                    <div class="day">T</div>
+                  </div>
+                  <div class="analytic-per-day">
+                    <div
+                      class="analytic"
+                      style="background-color: darkcyan"
+                    ></div>
+                    <div class="day">F</div>
+                  </div>
+                  <div class="analytic-per-day">
+                    <div class="analytic"></div>
+                    <div class="day">S</div>
+                  </div>
+                </div>
+              </div>
+              <div class="card reminders">
+                <p>Reminders</p>
+                <div class="text">
+                  <h2 class="meeting">Meeting with Arc Company</h2>
+                  <p class="time">Time:02.00pm-04.00pm</p>
+                </div>
+                <button class="btn add-project">📹 Start Meeting</button>
+              </div>
+              <div class="card team-collaboration">
+                <div class="collaboration-heading">
+                  <p>Team Collaboration</p>
+                  <button class="btn import-data">+ Add Member</button>
+                </div>
+                <div class="person">
+                  <img src="man-1.jpg" alt="man-image" class="person-image" />
+                  <div class="name-status">
+                    <p class="name">Aman Sharma</p>
+                    <p class="status">
+                      Working on
+                      <span class="status-word">Github Project Repository</span>
+                    </p>
+                  </div>
+                  <div class="status-icon completed">Completed</div>
+                </div>
+
+                <div class="person">
+                  <img src="man-2.jpg" alt="man-image" class="person-image" />
+                  <div class="name-status">
+                    <p class="name">Deepak Gupta</p>
+                    <p class="status">
+                      Working on
+                      <span class="status-word">Github Project Repository</span>
+                    </p>
+                  </div>
+
+                  <div class="status-icon in-progress">In Progress</div>
+                </div>
+
+                <div class="person">
+                  <img src="man-1.jpg" alt="man-image" class="person-image" />
+                  <div class="name-status">
+                    <p class="name">Pratham Sharma</p>
+                    <p class="status">
+                      Working on
+                      <span class="status-word">Github Project Repository</span>
+                    </p>
+                  </div>
+
+                  <div class="status-icon pending">Pending</div>
+                </div>
+
+                <div class="person">
+                  <img src="man-2.jpg" alt="man-image" class="person-image" />
+                  <div class="name-status">
+                    <p class="name">Akash Sharma</p>
+                    <p class="status">
+                      Working on
+                      <span class="status-word">Github Project Repository</span>
+                    </p>
+                  </div>
+
+                  <div class="status-icon in-progress">In Progress</div>
+                </div>
+              </div>
+              <div class="card project-progress">
+                <p id="progress-heading">Project Progress</p>
+
+                <!-- <div class="project-progress"> -->
+                <img
+                  class="progress-image"
+                  src="project-progress.png"
+                  alt="project-progress"
+                />
+                <div class="legend">
+                  <div class="icon-category">
+                    <div class="status-icon completed round-small"></div>
+                    <p class="small-font" style="color: green">
+                      &nbsp;Completed
+                    </p>
+                  </div>
+                  <div class="icon-category">
+                    <div class="status-icon in-progress round-small"></div>
+                    <p class="small-font" style="color: orange">
+                      &nbsp;In Progress
+                    </p>
+                  </div>
+                  <div class="icon-category">
+                    <div class="status-icon pending round-small"></div>
+                    <p class="small-font" style="color: red">&nbsp;Pending</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- </div> -->
+
+            <div class="project-tracker">
+              <div class="card project">
+                <div class="heading-button">
+                  <p>Project</p>
+                  <button class="btn import-data">+ New</button>
+                </div>
+                <div class="person">
+                  <img
+                    src="icon-1.jpg"
+                    alt="icon-image"
+                    class="round person-image"
+                  />
+                  <div class="name-status">
+                    <p class="name">Develop API Endpoints</p>
+                    <p class="status">Due date Nov 26,2024</p>
+                  </div>
+                </div>
+
+                <div class="person">
+                  <img
+                    src="icon-2.jpg"
+                    alt="icon-image"
+                    class="round person-image"
+                  />
+                  <div class="name-status">
+                    <p class="name">Develop API Endpoints</p>
+                    <p class="status">Due date Nov 26,2024</p>
+                  </div>
+                </div>
+
+                <div class="person">
+                  <img
+                    src="icon-1.jpg"
+                    alt="icon-image"
+                    class="round person-image"
+                  />
+                  <div class="name-status">
+                    <p class="name">Develop API Endpoints</p>
+                    <p class="status">Due date Nov 26,2024</p>
+                  </div>
+                </div>
+
+                <div class="person">
+                  <img
+                    src="icon-2.jpg"
+                    alt="icon-image"
+                    class="round person-image"
+                  />
+                  <div class="name-status">
+                    <p class="name">Develop API Endpoints</p>
+                    <p class="status">Due date Nov 26,2024</p>
+                  </div>
+                </div>
+
+                <div class="person">
+                  <img
+                    src="icon-1.jpg"
+                    alt="icon-image"
+                    class="round person-image"
+                  />
+                  <div class="name-status">
+                    <p class="name">Develop API Endpoints</p>
+                    <p class="status">Due date Nov 26,2024</p>
+                  </div>
+                </div>
+              </div>
+              <div class="card time-tracker">
+                <p class="timer-heading">Time Tracker</p>
+                <div class="timer-buttons">
+                  <p class="timer big-font">01:24:08</p>
+                  <div class="timer-icons">
+                    <button class="pause noborder round white big-font">
+                      ⏸</button
+                    ><button class="stop noborder round big-font">⏹</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
